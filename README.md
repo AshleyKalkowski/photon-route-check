@@ -59,3 +59,11 @@ The alternative orders are calculations on the same target rows. The public reco
 
 * Robert Stárek, Martin Bielak and Miroslav Ježek, [Measurement-device agnostic quantum tomography — data and code](https://doi.org/10.5281/zenodo.17302724), [research article](https://doi.org/10.1088/2058-9565/ae1320). The two experimental records come from [this repository snapshot](https://github.com/RobStarek/mda-tomo/tree/f31d82a13c5f4cb921f012129da75a71a9af4b00/experiment/two_qubit_experiment).
 * Radim Hošák, Robert Stárek and Miroslav Ježek, [Optics Express 26, 32878–32887 (2018)](https://doi.org/10.1364/OE.26.032878), [public route and notebook](https://github.com/rhosak/tomo-tsp/tree/71b6a94f7041787b0a216d751c63db7ea8b6bc3e). The calibrated replay and nearest-neighbor comparison here are separate from their published results.
+
+## Citation and reuse
+
+[Provenance](PROVENANCE.md) · [File hashes and evidence](research.json) · [Citation](CITATION.cff)
+
+[Research article](https://ashleykalkowski.com/research/photonic-routes/) · [Download the version 1.0 demo](https://ashleykalkowski.com/demos/photon-route-check-1.0.zip)
+
+The [MIT license](LICENSE.txt) applies only to the original [verify.py](verify.py) script. No license is granted here for the README, HTML demo, other documentation or metadata. The external target tables and route retain their respective terms.

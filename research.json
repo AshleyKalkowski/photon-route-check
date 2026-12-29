@@ -1,0 +1,123 @@
+{
+  "title": "Photon Route Check: Wave-plate order before and after calibration",
+  "author": "Ashley Kalkowski",
+  "assistance": "OpenAI Codex",
+  "repository": "https://github.com/AshleyKalkowski/photon-route-check",
+  "snapshot": {
+    "commit": "9aeffbfbce0614c640b7403a0b2ba015baa33889",
+    "url": "https://github.com/AshleyKalkowski/photon-route-check/tree/9aeffbfbce0614c640b7403a0b2ba015baa33889",
+    "committed_utc": "2026-12-29T02:36:59Z",
+    "files": {
+      "README.md": {
+        "bytes": 5426,
+        "sha256": "49272af9c191376f7ce2b886a585833e5c56e0bae61819c236d00645ced7dc62"
+      },
+      "verify.py": {
+        "bytes": 5126,
+        "sha256": "06b0a8fb2974b1a64a615863f466022f0785cfcc662edd296435b64a0a20f08a"
+      }
+    }
+  },
+  "kind": "computational replay",
+  "article": "https://ashleykalkowski.com/research/photonic-routes/",
+  "download": {
+    "url": "https://ashleykalkowski.com/demos/photon-route-check-1.0.zip",
+    "bytes": 8791,
+    "sha256": "fe0236b73db5863deba29afde704b14783a0629ea96dd73ed35bebf51bbaf599",
+    "members": {
+      "index.html": {
+        "bytes": 7462,
+        "sha256": "5db5c3922c5af851f8e87267cd76b4bb34921dc08e3c23ed23fd06c8a4e68805"
+      },
+      "verify.py": {
+        "bytes": 5126,
+        "sha256": "06b0a8fb2974b1a64a615863f466022f0785cfcc662edd296435b64a0a20f08a"
+      },
+      "README.md": {
+        "bytes": 5426,
+        "sha256": "49272af9c191376f7ce2b886a585833e5c56e0bae61819c236d00645ced7dc62"
+      }
+    }
+  },
+  "inputs": [
+    {
+      "name": "CaseErefv3.json",
+      "source": "https://raw.githubusercontent.com/RobStarek/mda-tomo/f31d82a13c5f4cb921f012129da75a71a9af4b00/experiment/two_qubit_experiment/CaseErefv3.json",
+      "commit": "f31d82a13c5f4cb921f012129da75a71a9af4b00",
+      "bytes": 232723,
+      "sha256": "bb7ffe41954e1f513119c18558e1e14e4fe7ef16d73d3af3d351ce3cf4f70e7b"
+    },
+    {
+      "name": "CaseEv4test.json",
+      "source": "https://raw.githubusercontent.com/RobStarek/mda-tomo/f31d82a13c5f4cb921f012129da75a71a9af4b00/experiment/two_qubit_experiment/CaseEv4test.json",
+      "commit": "f31d82a13c5f4cb921f012129da75a71a9af4b00",
+      "bytes": 139542,
+      "sha256": "1d7bf053a801cf2bfbebc4592e7770066bec028a01e3a81e05d97b806653cffd"
+    },
+    {
+      "name": "2q_6s.sol",
+      "source": "https://raw.githubusercontent.com/rhosak/tomo-tsp/71b6a94f7041787b0a216d751c63db7ea8b6bc3e/2q_6s.sol",
+      "commit": "71b6a94f7041787b0a216d751c63db7ea8b6bc3e",
+      "bytes": 105,
+      "sha256": "4ffe89d25d6122163eb4af21c2fc03266ee646ad52b89c5e9811b93b1f71432f"
+    }
+  ],
+  "references": [
+    {
+      "role": "Target records",
+      "doi": "10.5281/zenodo.17302724"
+    },
+    {
+      "role": "Target experiment",
+      "doi": "10.1088/2058-9565/ae1320"
+    },
+    {
+      "role": "Published permutation",
+      "doi": "10.1364/OE.26.032878"
+    }
+  ],
+  "verification": {
+    "runtime": "Python 3.9 or newer, standard library",
+    "fetch": "python verify.py --fetch",
+    "offline": "python verify.py CaseErefv3.json CaseEv4test.json 2q_6s.sol",
+    "instructions": "PROVENANCE.md#replay-the-comparison"
+  },
+  "model": {
+    "unit": "degrees per closed block",
+    "settings_per_block": 36,
+    "step": "Largest absolute change across four angles, without wrap-around",
+    "return_to_first": true
+  },
+  "results": [
+    {
+      "targets": "nominal",
+      "blocks": 38,
+      "ordinary": 1800.0,
+      "published": 1012.5,
+      "nearest": 1260.0
+    },
+    {
+      "targets": "calibrated",
+      "blocks": 18,
+      "ordinary": 2805.6005464319,
+      "published": 2957.9139782466,
+      "nearest": 1781.6805639509
+    }
+  ],
+  "limits": [
+    "Repeated blocks share angle patterns.",
+    "No transition times were measured for the alternative orders.",
+    "Nearest neighbor is a heuristic."
+  ],
+  "rights": {
+    "licenses": [
+      {
+        "spdx": "MIT",
+        "path": "verify.py",
+        "terms": "LICENSE.txt"
+      }
+    ],
+    "repository_wide_license": null,
+    "statement": "Only the original verify.py script is offered under MIT. No license is granted here for other materials. External inputs remain subject to their respective terms."
+  }
+}

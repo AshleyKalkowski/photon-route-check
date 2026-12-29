@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite Ashley Kalkowski and the pinned commit. This work was prepared with OpenAI Codex."
+type: software
+title: "Photon Route Check: Wave-plate order before and after calibration"
+authors:
+  - given-names: Ashley
+    family-names: Kalkowski
+date-released: "2026-12-29"
+commit: "9aeffbfbce0614c640b7403a0b2ba015baa33889"
+repository-code: "https://github.com/AshleyKalkowski/photon-route-check"
+url: "https://ashleykalkowski.com/research/photonic-routes/"
+repository-artifact: "https://ashleykalkowski.com/demos/photon-route-check-1.0.zip"
+abstract: "A Python replay of three orders for two-qubit polarization settings. Scores measure modeled angular travel per closed block. The MIT license covers only verify.py."
